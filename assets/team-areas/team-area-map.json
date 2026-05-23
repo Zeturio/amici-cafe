@@ -1,0 +1,27 @@
+{
+  "amici-crew": {
+    "label": "Amici Crew",
+    "image": "assets/team-areas/amici-crew.jpg",
+    "future_use": "Aushilfe, Servicekraft, neue Mitarbeiter, flexible Unterstützung"
+  },
+  "bar-kaffee": {
+    "label": "Bar & Kaffee",
+    "image": "assets/team-areas/bar-kaffee.jpg",
+    "future_use": "Barista, Senior Barista, Kaffee, Getränke, Qualität"
+  },
+  "gaestebetreuung": {
+    "label": "Gästebetreuung & Reservierungen",
+    "image": "assets/team-areas/gaestebetreuung.jpg",
+    "future_use": "Empfang, Reservierungen, Gästegefühl, Tischbetreuung"
+  },
+  "schichtleitung": {
+    "label": "Schichtleitung",
+    "image": "assets/team-areas/schichtleitung.jpg",
+    "future_use": "Schichtverantwortung, Aufgabenverteilung, operative Probleme"
+  },
+  "management": {
+    "label": "Management",
+    "image": "assets/team-areas/management.jpg",
+    "future_use": "Assistant Management, Café Management, Geschäftsleitung, Inhaber"
+  }
+}
